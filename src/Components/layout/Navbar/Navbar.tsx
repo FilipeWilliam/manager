@@ -45,6 +45,7 @@ export function Navbar() {
       <div className={classes.navbarMain}>
         <Group className={classes.header} justify="space-between">
           <h3>Manager</h3>
+          <img className={classes.logo} src="/favicon.ico" alt="Manager" />
           <Code fw={700}>v0.0.1-alpha</Code>
         </Group>
         {links}
